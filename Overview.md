@@ -1,8 +1,4 @@
-poll.js development guide
-=================================
 
-Overview
----------------------------------
 This project has many moving parts.
 
 * At its core is a [node.js](http://nodejs.org/) server running Express.
