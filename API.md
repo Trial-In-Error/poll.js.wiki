@@ -10,57 +10,62 @@ API Documentation
 	Does not support CORS.
 	No security.
 	
-/pollroute/exportpolljson/:pollid
+### /pollroute/exportpolljson/:pollid
 
 	Returns a poll in-full as a JSON object, as specified in `datamodel.md`.
 	Supports CORS.
 	No security.
 	
-/pollroute/exportpolljsonclean/:pollid
+### /pollroute/exportpolljsonclean/:pollid
 	
-	Returns a "clean" or "sparse" poll as a JSON object. A "clean" poll contains no user answers, only the questions and the possible responses to them. Used by /poll/:id.
+	Returns a "clean" or "sparse" poll as a JSON object.
+		A "clean" poll contains no user answers, only the questions and the possible responses to them.
+		Used by /poll/:id.
 	Does not support CORS.
 	No security.
 	
-/pollroute/closepoll/:pollid
+### /pollroute/closepoll/:pollid
 
 	Closes a poll.
 	Does not support CORS.
 	Secured by `reqOpenCloseRight` permission.
-	
-/pollroute/openpoll/:pollid
+
+### /pollroute/openpoll/:pollid
 
 	Opens a poll.
 	Does not support CORS.
 	Secured by `reqOpenCloseRight` permission.
 	
-/pollroute/answerpoll
+### /pollroute/answerpoll
 
-	Updates an existing poll object with answers provided by a user. Used by /poll/:id when submitting the answers.
+	Updates an existing poll object with answers provided by a user.
+		Used by /poll/:id when submitting the answers.
 	Does not support CORS.
 	Secured by `reqAnswerRight` permission.
 	
-/pollroute/frequency/:pollid/:questionid
+### /pollroute/frequency/:pollid/:questionid
 
 	Returns a CSV file with the frequency of each response to a given question. Not used by any client.
 	Does not support CORS.
 	No security.
 	
-/pollroute/bucketfrequency/:pollid/:questionid
+### /pollroute/bucketfrequency/:pollid/:questionid
 
 	Complex, half-implemented, untested, and not used by any client. On the chopping board.
 	Does not support CORS.
 	No security.
 	
-/pollroute/deletepoll/:pollid
+### /pollroute/deletepoll/:pollid
 
 	Deletes a poll. Used by admin index (/) page.
 	Does not support CORS.
 	Secured by `reqDeleteRight` permission.
 	
-/pollroute/importpoll
+### /pollroute/importpoll
 
 	Imports structed JSON (as per `datamodel.md`) into the database. Used by /importpoll.
 	Does not support CORS.
 	Secured by `reqCreateRight` permission.
-	NOTE: This route has a nasty habit of stringifying things; `{a: true}` is likely to become `{a: "true"}`. Be careful of this when reading/parsing polls, because they were likely imported this way.
+	NOTE: This route has a nasty habit of stringifying things.
+		`{a: true}` is likely to become `{a: "true"}`.
+		Be careful of this when reading/parsing polls, because they were likely imported this way.
