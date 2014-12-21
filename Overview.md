@@ -7,7 +7,7 @@ This project has many moving parts.
 		* Views are templates written in the [Jade templating language](http://jade-lang.com/) that are parsed down to HTML by the server and sent as a response (`res.render(view)`).
 			* If you change a view, a page refresh should show the changes.
 		* Some routes don't generate a view. The API routes, for instance, located at /pollroute/APICALLNAME, use `res.send(JSON)` to directly send JSON objects without any HTML tacked on.
-			* If you change a route, the server must be restarted to see any change. You can use `npm run godbless` to start the server back up without having to restart the database or redis. More on that below.
+			* If you change a route, the server must be restarted to see any change. You can use `npm run godbless` to start the server back up without having to restart the database or redis. More on that on the development tools page.
 	* Because it's a node.js server, it uses the [node package manager, npm](https://www.npmjs.com/), to install dependencies and startup.
 		* npm is configured with a file called `package.json`, at the project's top level.
 			* `package_dev.json` is a commented version of `package.json`
