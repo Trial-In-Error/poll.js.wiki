@@ -4,7 +4,7 @@ API testing has been done with the [Chrome extension Postman](https://chrome.goo
 
 API Documentation
 ---------------------------------
-/pollroute/listpolls
+### /pollroute/listpolls
 
 	Returns a list of all polls. Currently used by the index (/) page.
 	Does not support CORS.
