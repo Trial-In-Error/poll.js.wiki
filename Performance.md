@@ -9,9 +9,14 @@ Stress testing can be done with `loadtest`, which provides an apache benchmark-e
 Performance and compliance barometers
 ---------------------------------
 [Pagespeed Insights](https://developers.google.com/speed/pagespeed/insights/). Current score for Index: Current score for Index: 70 mobile, 87 desktop.
+
 [YSlow](http://yslow.org/). Current score for Index: 94.
+
 [Pingdom](http://tools.pingdom.com/fpt/). Current score for Index: 90.
+
 [GTmetrix](http://gtmetrix.com/). Current score for Index: 89%/95%.
 
+
 [W3C HTML Validator](http://validator.w3.org/#validate_by_uri)
+
 [W3C CSS Validator](http://validator.w3.org/#validate_by_uri)
