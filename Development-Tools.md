@@ -11,6 +11,7 @@ This project is built with grunt. Most files have two versions, one called `foo_
 
 Subtree Workflow
 ---------------------------------
+The visualization (v11n) source code is managed using git subtree. This allows for pulling frm the visualization repository as well as pushing to it.
 [creating the subtree](http://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/)
 
 	git remote add -f v11n https://github.com/whey86/vistool.git
@@ -41,5 +42,4 @@ deleting subtrees
 
 Jade syntax highlighting
 ---------------------------------
-If you use sublime, see this conversation: https://raw.githubusercontent.com/miksago/jade-tmbundle/master/Syntaxes/Jade.tmLanguage
-and this file: https://raw.githubusercontent.com/miksago/jade-tmbundle/master/Syntaxes/Jade.tmLanguage
+If you use sublime, see [this conversation](https://raw.githubusercontent.com/miksago/jade-tmbundle/master/Syntaxes/Jade.tmLanguage) and [this file](https://raw.githubusercontent.com/miksago/jade-tmbundle/master/Syntaxes/Jade.tmLanguage).
