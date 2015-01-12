@@ -3,6 +3,7 @@ Using Grunt
 This project is built with grunt. Most files have two versions, one called `foo_dev`, and one called `foo`. Make edits to `foo_dev` and then, from the project directory, type `grunt` to have the edits moved into `foo` and formatted for deployment. This will minify javascript, remove comments from JSON, check line endings, etc. In other words, good stuff! Note that on Windows, you may have to type `grunt.cmd`. Additionally, if using `grunt watch`, the work done by `grunt` is done automatically.
 
 * `grunt` or `grunt dist` does it all. Cleans log files, removes comments from package.json, checks line endings, lints source, and uglifies public javascript.
+* `grunt v11n` concatenates, minifies, and readies the v11n (visualization) source code for use from the subtree located at `./v11n/`.
 * `grunt cleaner` removes all log files and uglified public javascript. Note that this undoes the uglification of `grunt`.
 * `grunt linter` lints all javascript files.
 * `grunt ender` fixes all files' line endings to unix standard.
