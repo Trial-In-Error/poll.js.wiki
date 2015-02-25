@@ -1,8 +1,10 @@
 Below is the verbatim text provided when the server is run with `npm start` interspersed with comments.
-Note that the path to the working directory is written as '...' here but will be shown as the full path when you run `npm start` locally.
+
+Note that the path to the working directory is written as '...' here but will be shown as the full path when you run npm start locally.
+
 ---
 
-
+````
 $ npm start
 // this is the npm prestart script hook defined in package.json
 // it runs the databse_init_helper.js script, using forever to restart it if it crashes
@@ -12,13 +14,16 @@ $ npm start
 log -o ./logs/database_stdout.log -c node ./bin/database_init_helper.js
 
 // forever echos the script it's asked to keep alive
+
 info:    Forever processing file: ./bin/database_init_helper.js
+
 
 // this is the npm start script hook; like prestart it's defined in package.json. it always executes after prestart
 // it runs the redis_init_helper.js script, again, using forever to restart it
 > poll.js@0.0.1 start ...\poll.js
 > forever start --minUptime 1 --spinSleepTime 1000 -e ./logs/redis_errors.log -o
  ./logs/redis_stdout.log -c node ./bin/redis_init_helper.js
+
 
 info:    Forever processing file: ./bin/redis_init_helper.js
 
@@ -75,4 +80,4 @@ User is: false
 
 // this logging is done automatically by the included package morgan
 // it's in the form [request verb] [request route] [response code] [request-to-response delay] [size]
-GET / 200 6461ms - 1.97kb
+GET / 200 6461ms - 1.97kb````
